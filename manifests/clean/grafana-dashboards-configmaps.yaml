@@ -1,0 +1,217 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  data:
+    observability-k8s.json: "{\n  \"annotations\": {\n    \"list\": [\n      {\n \
+      \       \"builtIn\": 1,\n        \"datasource\": {\n          \"type\": \"grafana\"\
+      ,\n          \"uid\": \"-- Grafana --\"\n        },\n        \"enable\": true,\n\
+      \        \"hide\": true,\n        \"iconColor\": \"rgba(0, 211, 255, 1)\",\n\
+      \        \"name\": \"Annotations & Alerts\",\n        \"type\": \"dashboard\"\
+      \n      }\n    ]\n  },\n  \"editable\": true,\n  \"fiscalYearStartMonth\": 0,\n\
+      \  \"graphTooltip\": 0,\n  \"id\": 1,\n  \"links\": [],\n  \"panels\": [\n \
+      \   {\n      \"datasource\": {\n        \"default\": true,\n        \"type\"\
+      : \"prometheus\",\n        \"uid\": \"PBFA97CFB590B2093\"\n      },\n      \"\
+      fieldConfig\": {\n        \"defaults\": {\n          \"color\": {\n        \
+      \    \"mode\": \"palette-classic\"\n          },\n          \"custom\": {\n\
+      \            \"axisBorderShow\": false,\n            \"axisCenteredZero\": false,\n\
+      \            \"axisColorMode\": \"text\",\n            \"axisLabel\": \"\",\n\
+      \            \"axisPlacement\": \"auto\",\n            \"barAlignment\": 0,\n\
+      \            \"barWidthFactor\": 0.6,\n            \"drawStyle\": \"line\",\n\
+      \            \"fillOpacity\": 0,\n            \"gradientMode\": \"none\",\n\
+      \            \"hideFrom\": {\n              \"legend\": false,\n           \
+      \   \"tooltip\": false,\n              \"viz\": false\n            },\n    \
+      \        \"insertNulls\": false,\n            \"lineInterpolation\": \"linear\"\
+      ,\n            \"lineWidth\": 1,\n            \"pointSize\": 5,\n          \
+      \  \"scaleDistribution\": {\n              \"type\": \"linear\"\n          \
+      \  },\n            \"showPoints\": \"auto\",\n            \"spanNulls\": false,\n\
+      \            \"stacking\": {\n              \"group\": \"A\",\n            \
+      \  \"mode\": \"none\"\n            },\n            \"thresholdsStyle\": {\n\
+      \              \"mode\": \"off\"\n            }\n          },\n          \"\
+      mappings\": [],\n          \"thresholds\": {\n            \"mode\": \"absolute\"\
+      ,\n            \"steps\": [\n              {\n                \"color\": \"\
+      green\",\n                \"value\": null\n              },\n              {\n\
+      \                \"color\": \"red\",\n                \"value\": 80\n      \
+      \        }\n            ]\n          }\n        },\n        \"overrides\": []\n\
+      \      },\n      \"gridPos\": {\n        \"h\": 8,\n        \"w\": 12,\n   \
+      \     \"x\": 0,\n        \"y\": 0\n      },\n      \"id\": 2,\n      \"options\"\
+      : {\n        \"legend\": {\n          \"calcs\": [],\n          \"displayMode\"\
+      : \"list\",\n          \"placement\": \"bottom\",\n          \"showLegend\"\
+      : true\n        },\n        \"tooltip\": {\n          \"mode\": \"single\",\n\
+      \          \"sort\": \"none\"\n        }\n      },\n      \"targets\": [\n \
+      \       {\n          \"datasource\": {\n            \"type\": \"prometheus\"\
+      ,\n            \"uid\": \"PBFA97CFB590B2093\"\n          },\n          \"editorMode\"\
+      : \"code\",\n          \"expr\": \"sum(rate(http_requests_total[1m]))\",\n \
+      \         \"instant\": false,\n          \"legendFormat\": \"__auto\",\n   \
+      \       \"range\": true,\n          \"refId\": \"A\"\n        }\n      ],\n\
+      \      \"title\": \"D\xE9bit HTTP API\",\n      \"type\": \"timeseries\"\n \
+      \   },\n    {\n      \"datasource\": {\n        \"default\": true,\n       \
+      \ \"type\": \"prometheus\",\n        \"uid\": \"PBFA97CFB590B2093\"\n      },\n\
+      \      \"fieldConfig\": {\n        \"defaults\": {\n          \"color\": {\n\
+      \            \"mode\": \"palette-classic\"\n          },\n          \"custom\"\
+      : {\n            \"axisBorderShow\": false,\n            \"axisCenteredZero\"\
+      : false,\n            \"axisColorMode\": \"text\",\n            \"axisLabel\"\
+      : \"\",\n            \"axisPlacement\": \"auto\",\n            \"barAlignment\"\
+      : 0,\n            \"barWidthFactor\": 0.6,\n            \"drawStyle\": \"line\"\
+      ,\n            \"fillOpacity\": 0,\n            \"gradientMode\": \"none\",\n\
+      \            \"hideFrom\": {\n              \"legend\": false,\n           \
+      \   \"tooltip\": false,\n              \"viz\": false\n            },\n    \
+      \        \"insertNulls\": false,\n            \"lineInterpolation\": \"linear\"\
+      ,\n            \"lineWidth\": 1,\n            \"pointSize\": 5,\n          \
+      \  \"scaleDistribution\": {\n              \"type\": \"linear\"\n          \
+      \  },\n            \"showPoints\": \"auto\",\n            \"spanNulls\": false,\n\
+      \            \"stacking\": {\n              \"group\": \"A\",\n            \
+      \  \"mode\": \"none\"\n            },\n            \"thresholdsStyle\": {\n\
+      \              \"mode\": \"off\"\n            }\n          },\n          \"\
+      mappings\": [],\n          \"thresholds\": {\n            \"mode\": \"absolute\"\
+      ,\n            \"steps\": [\n              {\n                \"color\": \"\
+      green\",\n                \"value\": null\n              },\n              {\n\
+      \                \"color\": \"red\",\n                \"value\": 80\n      \
+      \        }\n            ]\n          }\n        },\n        \"overrides\": []\n\
+      \      },\n      \"gridPos\": {\n        \"h\": 8,\n        \"w\": 12,\n   \
+      \     \"x\": 0,\n        \"y\": 8\n      },\n      \"id\": 1,\n      \"options\"\
+      : {\n        \"legend\": {\n          \"calcs\": [],\n          \"displayMode\"\
+      : \"list\",\n          \"placement\": \"bottom\",\n          \"showLegend\"\
+      : true\n        },\n        \"tooltip\": {\n          \"mode\": \"single\",\n\
+      \          \"sort\": \"none\"\n        }\n      },\n      \"targets\": [\n \
+      \       {\n          \"datasource\": {\n            \"type\": \"prometheus\"\
+      ,\n            \"uid\": \"PBFA97CFB590B2093\"\n          },\n          \"editorMode\"\
+      : \"code\",\n          \"expr\": \"up\",\n          \"instant\": false,\n  \
+      \        \"legendFormat\": \"__auto\",\n          \"range\": true,\n       \
+      \   \"refId\": \"A\"\n        }\n      ],\n      \"title\": \"API Pods Up\"\
+      ,\n      \"type\": \"timeseries\"\n    }\n  ],\n  \"schemaVersion\": 39,\n \
+      \ \"tags\": [],\n  \"templating\": {\n    \"list\": []\n  },\n  \"time\": {\n\
+      \    \"from\": \"now-6h\",\n    \"to\": \"now\"\n  },\n  \"timepicker\": {},\n\
+      \  \"timezone\": \"browser\",\n  \"title\": \"Observability K8s\",\n  \"uid\"\
+      : \"bg8cjp2t4j3eoa\",\n  \"version\": 6,\n  \"weekStart\": \"\"\n}"
+  kind: ConfigMap
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: "{\"apiVersion\":\"v1\",\"\
+        data\":{\"observability-k8s.json\":\"{\\n  \\\"annotations\\\": {\\n    \\\
+        \"list\\\": [\\n      {\\n        \\\"builtIn\\\": 1,\\n        \\\"datasource\\\
+        \": {\\n          \\\"type\\\": \\\"grafana\\\",\\n          \\\"uid\\\":\
+        \ \\\"-- Grafana --\\\"\\n        },\\n        \\\"enable\\\": true,\\n  \
+        \      \\\"hide\\\": true,\\n        \\\"iconColor\\\": \\\"rgba(0, 211, 255,\
+        \ 1)\\\",\\n        \\\"name\\\": \\\"Annotations \\u0026 Alerts\\\",\\n \
+        \       \\\"type\\\": \\\"dashboard\\\"\\n      }\\n    ]\\n  },\\n  \\\"\
+        editable\\\": true,\\n  \\\"fiscalYearStartMonth\\\": 0,\\n  \\\"graphTooltip\\\
+        \": 0,\\n  \\\"id\\\": 1,\\n  \\\"links\\\": [],\\n  \\\"panels\\\": [\\n\
+        \    {\\n      \\\"datasource\\\": {\\n        \\\"default\\\": true,\\n \
+        \       \\\"type\\\": \\\"prometheus\\\",\\n        \\\"uid\\\": \\\"PBFA97CFB590B2093\\\
+        \"\\n      },\\n      \\\"fieldConfig\\\": {\\n        \\\"defaults\\\": {\\\
+        n          \\\"color\\\": {\\n            \\\"mode\\\": \\\"palette-classic\\\
+        \"\\n          },\\n          \\\"custom\\\": {\\n            \\\"axisBorderShow\\\
+        \": false,\\n            \\\"axisCenteredZero\\\": false,\\n            \\\
+        \"axisColorMode\\\": \\\"text\\\",\\n            \\\"axisLabel\\\": \\\"\\\
+        \",\\n            \\\"axisPlacement\\\": \\\"auto\\\",\\n            \\\"\
+        barAlignment\\\": 0,\\n            \\\"barWidthFactor\\\": 0.6,\\n       \
+        \     \\\"drawStyle\\\": \\\"line\\\",\\n            \\\"fillOpacity\\\":\
+        \ 0,\\n            \\\"gradientMode\\\": \\\"none\\\",\\n            \\\"\
+        hideFrom\\\": {\\n              \\\"legend\\\": false,\\n              \\\"\
+        tooltip\\\": false,\\n              \\\"viz\\\": false\\n            },\\\
+        n            \\\"insertNulls\\\": false,\\n            \\\"lineInterpolation\\\
+        \": \\\"linear\\\",\\n            \\\"lineWidth\\\": 1,\\n            \\\"\
+        pointSize\\\": 5,\\n            \\\"scaleDistribution\\\": {\\n          \
+        \    \\\"type\\\": \\\"linear\\\"\\n            },\\n            \\\"showPoints\\\
+        \": \\\"auto\\\",\\n            \\\"spanNulls\\\": false,\\n            \\\
+        \"stacking\\\": {\\n              \\\"group\\\": \\\"A\\\",\\n           \
+        \   \\\"mode\\\": \\\"none\\\"\\n            },\\n            \\\"thresholdsStyle\\\
+        \": {\\n              \\\"mode\\\": \\\"off\\\"\\n            }\\n       \
+        \   },\\n          \\\"mappings\\\": [],\\n          \\\"thresholds\\\": {\\\
+        n            \\\"mode\\\": \\\"absolute\\\",\\n            \\\"steps\\\":\
+        \ [\\n              {\\n                \\\"color\\\": \\\"green\\\",\\n \
+        \               \\\"value\\\": null\\n              },\\n              {\\\
+        n                \\\"color\\\": \\\"red\\\",\\n                \\\"value\\\
+        \": 80\\n              }\\n            ]\\n          }\\n        },\\n   \
+        \     \\\"overrides\\\": []\\n      },\\n      \\\"gridPos\\\": {\\n     \
+        \   \\\"h\\\": 8,\\n        \\\"w\\\": 12,\\n        \\\"x\\\": 0,\\n    \
+        \    \\\"y\\\": 0\\n      },\\n      \\\"id\\\": 2,\\n      \\\"options\\\"\
+        : {\\n        \\\"legend\\\": {\\n          \\\"calcs\\\": [],\\n        \
+        \  \\\"displayMode\\\": \\\"list\\\",\\n          \\\"placement\\\": \\\"\
+        bottom\\\",\\n          \\\"showLegend\\\": true\\n        },\\n        \\\
+        \"tooltip\\\": {\\n          \\\"mode\\\": \\\"single\\\",\\n          \\\"\
+        sort\\\": \\\"none\\\"\\n        }\\n      },\\n      \\\"targets\\\": [\\\
+        n        {\\n          \\\"datasource\\\": {\\n            \\\"type\\\": \\\
+        \"prometheus\\\",\\n            \\\"uid\\\": \\\"PBFA97CFB590B2093\\\"\\n\
+        \          },\\n          \\\"editorMode\\\": \\\"code\\\",\\n          \\\
+        \"expr\\\": \\\"sum(rate(http_requests_total[1m]))\\\",\\n          \\\"instant\\\
+        \": false,\\n          \\\"legendFormat\\\": \\\"__auto\\\",\\n          \\\
+        \"range\\\": true,\\n          \\\"refId\\\": \\\"A\\\"\\n        }\\n   \
+        \   ],\\n      \\\"title\\\": \\\"D\xE9bit HTTP API\\\",\\n      \\\"type\\\
+        \": \\\"timeseries\\\"\\n    },\\n    {\\n      \\\"datasource\\\": {\\n \
+        \       \\\"default\\\": true,\\n        \\\"type\\\": \\\"prometheus\\\"\
+        ,\\n        \\\"uid\\\": \\\"PBFA97CFB590B2093\\\"\\n      },\\n      \\\"\
+        fieldConfig\\\": {\\n        \\\"defaults\\\": {\\n          \\\"color\\\"\
+        : {\\n            \\\"mode\\\": \\\"palette-classic\\\"\\n          },\\n\
+        \          \\\"custom\\\": {\\n            \\\"axisBorderShow\\\": false,\\\
+        n            \\\"axisCenteredZero\\\": false,\\n            \\\"axisColorMode\\\
+        \": \\\"text\\\",\\n            \\\"axisLabel\\\": \\\"\\\",\\n          \
+        \  \\\"axisPlacement\\\": \\\"auto\\\",\\n            \\\"barAlignment\\\"\
+        : 0,\\n            \\\"barWidthFactor\\\": 0.6,\\n            \\\"drawStyle\\\
+        \": \\\"line\\\",\\n            \\\"fillOpacity\\\": 0,\\n            \\\"\
+        gradientMode\\\": \\\"none\\\",\\n            \\\"hideFrom\\\": {\\n     \
+        \         \\\"legend\\\": false,\\n              \\\"tooltip\\\": false,\\\
+        n              \\\"viz\\\": false\\n            },\\n            \\\"insertNulls\\\
+        \": false,\\n            \\\"lineInterpolation\\\": \\\"linear\\\",\\n   \
+        \         \\\"lineWidth\\\": 1,\\n            \\\"pointSize\\\": 5,\\n   \
+        \         \\\"scaleDistribution\\\": {\\n              \\\"type\\\": \\\"\
+        linear\\\"\\n            },\\n            \\\"showPoints\\\": \\\"auto\\\"\
+        ,\\n            \\\"spanNulls\\\": false,\\n            \\\"stacking\\\":\
+        \ {\\n              \\\"group\\\": \\\"A\\\",\\n              \\\"mode\\\"\
+        : \\\"none\\\"\\n            },\\n            \\\"thresholdsStyle\\\": {\\\
+        n              \\\"mode\\\": \\\"off\\\"\\n            }\\n          },\\\
+        n          \\\"mappings\\\": [],\\n          \\\"thresholds\\\": {\\n    \
+        \        \\\"mode\\\": \\\"absolute\\\",\\n            \\\"steps\\\": [\\\
+        n              {\\n                \\\"color\\\": \\\"green\\\",\\n      \
+        \          \\\"value\\\": null\\n              },\\n              {\\n   \
+        \             \\\"color\\\": \\\"red\\\",\\n                \\\"value\\\"\
+        : 80\\n              }\\n            ]\\n          }\\n        },\\n     \
+        \   \\\"overrides\\\": []\\n      },\\n      \\\"gridPos\\\": {\\n       \
+        \ \\\"h\\\": 8,\\n        \\\"w\\\": 12,\\n        \\\"x\\\": 0,\\n      \
+        \  \\\"y\\\": 8\\n      },\\n      \\\"id\\\": 1,\\n      \\\"options\\\"\
+        : {\\n        \\\"legend\\\": {\\n          \\\"calcs\\\": [],\\n        \
+        \  \\\"displayMode\\\": \\\"list\\\",\\n          \\\"placement\\\": \\\"\
+        bottom\\\",\\n          \\\"showLegend\\\": true\\n        },\\n        \\\
+        \"tooltip\\\": {\\n          \\\"mode\\\": \\\"single\\\",\\n          \\\"\
+        sort\\\": \\\"none\\\"\\n        }\\n      },\\n      \\\"targets\\\": [\\\
+        n        {\\n          \\\"datasource\\\": {\\n            \\\"type\\\": \\\
+        \"prometheus\\\",\\n            \\\"uid\\\": \\\"PBFA97CFB590B2093\\\"\\n\
+        \          },\\n          \\\"editorMode\\\": \\\"code\\\",\\n          \\\
+        \"expr\\\": \\\"up\\\",\\n          \\\"instant\\\": false,\\n          \\\
+        \"legendFormat\\\": \\\"__auto\\\",\\n          \\\"range\\\": true,\\n  \
+        \        \\\"refId\\\": \\\"A\\\"\\n        }\\n      ],\\n      \\\"title\\\
+        \": \\\"API Pods Up\\\",\\n      \\\"type\\\": \\\"timeseries\\\"\\n    }\\\
+        n  ],\\n  \\\"schemaVersion\\\": 39,\\n  \\\"tags\\\": [],\\n  \\\"templating\\\
+        \": {\\n    \\\"list\\\": []\\n  },\\n  \\\"time\\\": {\\n    \\\"from\\\"\
+        : \\\"now-6h\\\",\\n    \\\"to\\\": \\\"now\\\"\\n  },\\n  \\\"timepicker\\\
+        \": {},\\n  \\\"timezone\\\": \\\"browser\\\",\\n  \\\"title\\\": \\\"Observability\
+        \ K8s\\\",\\n  \\\"uid\\\": \\\"bg8cjp2t4j3eoa\\\",\\n  \\\"version\\\": 6,\\\
+        n  \\\"weekStart\\\": \\\"\\\"\\n}\"},\"kind\":\"ConfigMap\",\"metadata\"\
+        :{\"annotations\":{},\"name\":\"grafana-dashboards-backup\",\"namespace\"\
+        :\"monitoring\"}}\n"
+    creationTimestamp: '2026-12-25T15:00:32Z'
+    name: grafana-dashboards-backup
+    namespace: monitoring
+    resourceVersion: '9643'
+    uid: 31fa74e7-b08e-4523-888b-ef483c8faf1f
+- apiVersion: v1
+  data:
+    dashboards.yaml: "apiVersion: 1\nproviders:\n  - name: default\n    orgId: 1\n\
+      \    folder: \"\"\n    type: file\n    disableDeletion: false\n    editable:\
+      \ true\n    options:\n      path: /var/lib/grafana/dashboards"
+  kind: ConfigMap
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: '{"apiVersion":"v1","data":{"dashboards.yaml":"apiVersion:
+        1\nproviders:\n  - name: default\n    orgId: 1\n    folder: \"\"\n    type:
+        file\n    disableDeletion: false\n    editable: true\n    options:\n      path:
+        /var/lib/grafana/dashboards"},"kind":"ConfigMap","metadata":{"annotations":{},"name":"grafana-dashboards-provider","namespace":"monitoring"}}
+
+        '
+    creationTimestamp: '2026-12-25T15:02:01Z'
+    name: grafana-dashboards-provider
+    namespace: monitoring
+    resourceVersion: '9918'
+    uid: 08ae8bad-0930-43ef-9bd0-0e091910de58
+kind: List
+metadata: {}

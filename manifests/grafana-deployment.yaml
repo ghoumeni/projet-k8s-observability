@@ -1,0 +1,90 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations:
+    deployment.kubernetes.io/revision: "2"
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"apps/v1","kind":"Deployment","metadata":{"annotations":{},"name":"grafana","namespace":"monitoring"},"spec":{"replicas":1,"selector":{"matchLabels":{"app":"grafana"}},"template":{"metadata":{"labels":{"app":"grafana"}},"spec":{"containers":[{"env":[{"name":"GF_SECURITY_ADMIN_USER","value":"admin"},{"name":"GF_SECURITY_ADMIN_PASSWORD","value":"admin"}],"image":"grafana/grafana:11.2.0","name":"grafana","ports":[{"containerPort":3000}],"volumeMounts":[{"mountPath":"/etc/grafana/provisioning/datasources","name":"ds"}]}],"volumes":[{"configMap":{"name":"grafana-datasources"},"name":"ds"}]}}}}
+  creationTimestamp: "2026-12-25T13:55:35Z"
+  generation: 2
+  name: grafana
+  namespace: monitoring
+  resourceVersion: "10008"
+  uid: 5d9a9815-02f6-46f7-9d30-f1c6fb2451c4
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 10
+  selector:
+    matchLabels:
+      app: grafana
+  strategy:
+    rollingUpdate:
+      maxSurge: 25%
+      maxUnavailable: 25%
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        app: grafana
+    spec:
+      containers:
+      - env:
+        - name: GF_SECURITY_ADMIN_USER
+          value: admin
+        - name: GF_SECURITY_ADMIN_PASSWORD
+          value: admin
+        image: grafana/grafana:11.2.0
+        imagePullPolicy: IfNotPresent
+        name: grafana
+        ports:
+        - containerPort: 3000
+          protocol: TCP
+        resources: {}
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /etc/grafana/provisioning/datasources
+          name: ds
+        - mountPath: /etc/grafana/provisioning/dashboards
+          name: dashboards-provider
+        - mountPath: /var/lib/grafana/dashboards
+          name: dashboards-json
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - configMap:
+          defaultMode: 420
+          name: grafana-datasources
+        name: ds
+      - configMap:
+          defaultMode: 420
+          name: grafana-dashboards-provider
+        name: dashboards-provider
+      - configMap:
+          defaultMode: 420
+          name: grafana-dashboards-backup
+        name: dashboards-json
+status:
+  availableReplicas: 1
+  conditions:
+  - lastTransitionTime: "2026-12-25T13:56:25Z"
+    lastUpdateTime: "2026-12-25T13:56:25Z"
+    message: Deployment has minimum availability.
+    reason: MinimumReplicasAvailable
+    status: "True"
+    type: Available
+  - lastTransitionTime: "2026-12-25T13:55:35Z"
+    lastUpdateTime: "2026-12-25T15:04:23Z"
+    message: ReplicaSet "grafana-7fc8f69c9d" has successfully progressed.
+    reason: NewReplicaSetAvailable
+    status: "True"
+    type: Progressing
+  observedGeneration: 2
+  readyReplicas: 1
+  replicas: 1
+  terminatingReplicas: 0
+  updatedReplicas: 1
